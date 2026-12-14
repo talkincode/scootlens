@@ -39,19 +39,19 @@ flowchart TB
 macOS / Linux（Homebrew）：
 
 ```bash
-brew install scootship/tap/scootlens
+brew install talkincode/tap/scootlens
 ```
 
 Debian / Ubuntu（apt，amd64 / arm64 / armhf）：
 
 ```bash
-curl -fsSL https://scootship.github.io/apt-tap/pubkey.gpg | sudo gpg --dearmor -o /usr/share/keyrings/scootship-apt-tap.gpg
-echo "deb [signed-by=/usr/share/keyrings/scootship-apt-tap.gpg] https://scootship.github.io/apt-tap stable main" | sudo tee /etc/apt/sources.list.d/scootship-apt-tap.list
+curl -fsSL https://talkincode.github.io/apt-tap/pubkey.gpg | sudo gpg --dearmor -o /usr/share/keyrings/talkincode-apt-tap.gpg
+echo "deb [signed-by=/usr/share/keyrings/talkincode-apt-tap.gpg] https://talkincode.github.io/apt-tap stable main" | sudo tee /etc/apt/sources.list.d/talkincode-apt-tap.list
 sudo apt update
 sudo apt install scootlens
 ```
 
-也可从 [Releases](https://github.com/scootship/scootlens/releases) 直接下载各平台的
+也可从 [Releases](https://github.com/talkincode/scootlens/releases) 直接下载各平台的
 `scootlens-<tag>-<平台>.tar.gz`（内含 `scootlensd` / `scootctl` / `scootlens-mcp`
 三个二进制；Linux 版为 musl 静态链接）。发布版 `scootlensd` 内嵌 Web Console，
 启动后直接访问 `/` 即可，`--console-dir` 仍可指向自定义构建覆盖。
